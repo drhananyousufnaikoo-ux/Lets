@@ -1,0 +1,6 @@
+{
+  "name": "Online Coaching",
+  "description": "Personalized AI coaching sessions, goal tracking, and expert advice at your fingertips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
